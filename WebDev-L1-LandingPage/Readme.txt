@@ -16,6 +16,7 @@ The website is designed to provide an attractive introduction to travel destinat
 - Travel destination presentation
 - Easy navigation
 - Responsive design
+- Desktop and Mobile View Design
 
 ## Project Structure
 ```text
