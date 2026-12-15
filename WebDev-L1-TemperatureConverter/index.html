@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Temperature Converter</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="sky" aria-hidden="true"></div>
+
+  <main class="card">
+    <!-- Live thermometer -->
+    <aside class="gauge" aria-hidden="true">
+      <div class="tube"><div id="mercury"></div></div>
+      <div class="bulb"></div>
+      <p id="mood">Ready</p>
+    </aside>
+
+    <section>
+      <h1>Temperature Converter</h1>
+
+      <form id="form" novalidate>
+        <label for="temperature">Temperature</label>
+        <input type="text" id="temperature" inputmode="text" autocomplete="off"
+               placeholder="e.g. 36.6" aria-describedby="error">
+        <p id="error" role="alert"></p>
+
+        <fieldset>
+          <legend>Input unit</legend>
+          <div class="units">
+            <label><input type="radio" name="unit" value="C" checked><span>Celsius °C</span></label>
+            <label><input type="radio" name="unit" value="F"><span>Fahrenheit °F</span></label>
+            <label><input type="radio" name="unit" value="K"><span>Kelvin K</span></label>
+          </div>
+        </fieldset>
+
+        <button type="submit">Convert temperature</button>
+      </form>
+
+      <dl class="results" aria-live="polite">
+        <div id="boxC"><dt>Celsius</dt><dd><output id="outC">--</output> °C</dd></div>
+        <div id="boxF"><dt>Fahrenheit</dt><dd><output id="outF">--</output> °F</dd></div>
+        <div id="boxK"><dt>Kelvin</dt><dd><output id="outK">--</output> K</dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
