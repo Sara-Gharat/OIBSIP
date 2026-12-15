@@ -10,4 +10,4 @@ PERSONALIZE BEFORE PUBLISHING:
 - Add real project screenshots and repository/demo links. Current project visuals are illustrative CSS mockups.
 - Add exact college names, years and certifications to the education timeline.
 
-NOTE: Contact form is a front-end demo and does not send email. Connect a form service or backend for real delivery. Google Fonts and Font Awesome need internet access.
+
