@@ -4,16 +4,10 @@
 A modern, interactive and responsive personal portfolio website showcasing my skills, education, projects and professional profile as an MCA student and aspiring Frontend Developer.
 
 ## Features
-- Interactive particle background
-- Custom desktop cursor
-- 3D project card tilt effects
-- Interactive developer terminal
 - Education timeline
 - Dark and light mode
-- Preloader animation
-- Scroll progress indicator
-- Project detail popups
 - Responsive layout
+- Smooth scroll navigation between sections
 
 ## Technologies Used
 - HTML5
